@@ -118,9 +118,13 @@
     "\uE045 to start the queue": "\uE045 per avviare la coda",
     "\uE046 to delete an item": "\uE046 per eliminare un elemento",
 
+    "day": "giorno",
     "days": "giorni",
+    "hour": "ora",
     "hours": "ore",
+    "minute": "minuto",
     "minutes": "minuti",
+    "second": "secondo",
     "seconds": "secondi",
 
     "Downloading": "Download in corso",

@@ -135,28 +135,20 @@ void secsToTime(uint32_t seconds, char *out)
         seconds = 59;
     }
 
-    bool visible = false;
+    // Leave out the parts which are zero, but never all of them.
+    char *start = out;
 
     if(days)
-    {
-        sprintf(out, "%u %s ", days, localise("days"));
-        out += strlen(out);
-        visible = true;
-    }
-    if(hours || visible)
-    {
-        sprintf(out, visible ? "%02u %s " : "%u %s ", hours, localise("hours"));
-        out += strlen(out);
-        visible = true;
-    }
-    if(minutes || visible)
-    {
-        sprintf(out, visible ? "%02u %s " : "%u %s ", minutes, localise("minutes"));
-        out += strlen(out);
-        visible = true;
-    }
+        out += sprintf(out, "%u %s ", days, localise(days == 1 ? "day" : "days"));
+    if(hours)
+        out += sprintf(out, "%u %s ", hours, localise(hours == 1 ? "hour" : "hours"));
+    if(minutes)
+        out += sprintf(out, "%u %s ", minutes, localise(minutes == 1 ? "minute" : "minutes"));
 
-    sprintf(out, visible ? "%02u %s" : "%u %s", seconds, localise("seconds"));
+    if(seconds || out == start)
+        sprintf(out, "%u %s", seconds, localise(seconds == 1 ? "second" : "seconds"));
+    else
+        out[-1] = '\0'; // the space after the last part
 }
 
 uint8_t charToByte(char c)

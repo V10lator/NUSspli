@@ -108,9 +108,13 @@
     "\uE046 to add to the queue": "\uE046 pour ajouter à la file d'attente",
     "\uE003 to uninstall": "\uE003 pour désinstaller",
 
+    "day": "jour",
     "days": "jours",
+    "hour": "heure",
     "hours": "heures",
+    "minute": "minute",
     "minutes": "minutes",
+    "second": "seconde",
     "seconds": "secondes",
 
     "Downloading": "Téléchargement",

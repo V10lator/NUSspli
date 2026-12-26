@@ -108,9 +108,13 @@
     "\uE046 to add to the queue": "\uE046 zum Hinzufügen zur Warteschlange",
     "\uE003 to uninstall": "\uE003 zum Deinstallieren",
 
+    "day": "T.",
     "days": "T.",
+    "hour": "Std.",
     "hours": "Std.",
+    "minute": "Min.",
     "minutes": "Min.",
+    "second": "Sek.",
     "seconds": "Sek.",
 
     "Downloading": "Downloade",

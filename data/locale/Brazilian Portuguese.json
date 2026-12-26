@@ -118,9 +118,13 @@
     "\uE045 to start the queue": "\uE045 para começar instalação",
     "\uE046 to delete an item": "\uE046 para remover item",
 
+    "day": "dia",
     "days": "dias",
+    "hour": "hora",
     "hours": "horas",
+    "minute": "minuto",
     "minutes": "minutos",
+    "second": "segundo",
     "seconds": "segundos",
 
     "Downloading": "Baixando",

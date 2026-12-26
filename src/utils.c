@@ -139,24 +139,24 @@ void secsToTime(uint32_t seconds, char *out)
 
     if(days)
     {
-        sprintf(out, "%u %s ", days, localise("days"));
+        sprintf(out, "%u %s ", days, localise(days == 1 ? "day" : "days"));
         out += strlen(out);
         visible = true;
     }
     if(hours || visible)
     {
-        sprintf(out, visible ? "%02u %s " : "%u %s ", hours, localise("hours"));
+        sprintf(out, visible ? "%02u %s " : "%u %s ", hours, localise(hours == 1 ? "hour" : "hours"));
         out += strlen(out);
         visible = true;
     }
     if(minutes || visible)
     {
-        sprintf(out, visible ? "%02u %s " : "%u %s ", minutes, localise("minutes"));
+        sprintf(out, visible ? "%02u %s " : "%u %s ", minutes, localise(minutes == 1 ? "minute" : "minutes"));
         out += strlen(out);
         visible = true;
     }
 
-    sprintf(out, visible ? "%02u %s" : "%u %s", seconds, localise("seconds"));
+    sprintf(out, visible ? "%02u %s" : "%u %s", seconds, localise(seconds == 1 ? "second" : "seconds"));
 }
 
 uint8_t charToByte(char c)

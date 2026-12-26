@@ -117,9 +117,13 @@
     "\uE046 to add to the queue": "\uE046 to add to the queue",
     "\uE003 to uninstall": "\uE003 to uninstall",
 
+    "day": "day",
     "days": "days",
+    "hour": "hour",
     "hours": "hours",
+    "minute": "minute",
     "minutes": "minutes",
+    "second": "second",
     "seconds": "seconds",
 
     "Downloading": "Downloading",

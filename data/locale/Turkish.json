@@ -111,9 +111,13 @@
     "\uE046 to add to the queue": "Kuyruğa eklemek için \uE046 tuşuna bas",
     "\uE003 to uninstall": "Kaldırmak için \uE003 tuşuna bas",
 
+    "day": "gün",
     "days": "gün",
+    "hour": "saat",
     "hours": "saat",
+    "minute": "dakika",
     "minutes": "dakika",
+    "second": "saniye",
     "seconds": "saniye",
 
     "Downloading": "İndiriliyor",
